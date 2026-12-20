@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AudioRealm — Accessible Windows Software, QA Tools &amp; Audio Utilities</title>
+  <meta name="description" content="AudioRealm builds fast, screen-reader-first Windows software, WCAG accessibility auditors, and standalone desktop utilities." />
+  <meta property="og:title" content="AudioRealm — Accessible Windows Software &amp; Tools" />
+  <meta property="og:description" content="Explore standalone, NVDA-friendly Windows software including AccessLens WCAG Accessibility Auditor." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://audiorealm.github.io/" />
+  <link rel="canonical" href="https://audiorealm.github.io/" />
+  <style>
+    :root { --bg:#090f1c; --card:#121b2e; --text:#f4f7fd; --muted:#b8c4db; --accent:#38bdf8; --green:#22c55e; --border:#24324d; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .skip-link { position:absolute; left:-9999px; top:0; background:var(--accent); color:#04101d; padding:10px 16px; font-weight:700; z-index:1000; }
+    .skip-link:focus { left:12px; top:12px; }
+    a { color:var(--accent); }
+    a:focus { outline:3px solid #fde047; outline-offset:2px; }
+    .container { max-width:980px; margin:0 auto; padding:24px 18px; }
+    header { border-bottom:1px solid var(--border); padding:16px 0; }
+    nav { display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:space-between; }
+    .brand { font-size:1.45rem; font-weight:800; color:var(--text); text-decoration:none; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:16px; list-style:none; margin:0; padding:0; }
+    .hero { padding:46px 0 28px; }
+    h1 { font-size:2.3rem; line-height:1.2; margin:0 0 14px; }
+    .lead { font-size:1.12rem; color:var(--muted); max-width:760px; }
+    .software-card { background:var(--card); border:2px solid var(--accent); border-radius:12px; padding:26px; margin:24px 0; }
+    .software-card h2, .software-card h3 { margin-top:0; color:var(--accent); }
+    .badge { display:inline-block; background:#172e47; color:var(--accent); border:1px solid var(--accent); padding:3px 10px; border-radius:999px; font-size:0.85rem; font-weight:700; margin-bottom:10px; }
+    .cta-group { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+    .btn-primary { display:inline-block; background:var(--accent); color:#04101d; padding:13px 22px; border-radius:8px; font-weight:800; text-decoration:none; }
+    .btn-secondary { display:inline-block; background:transparent; color:var(--text); border:2px solid var(--accent); padding:11px 20px; border-radius:8px; font-weight:700; text-decoration:none; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin:24px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:20px; }
+    .card h3 { margin-top:0; color:var(--accent); }
+    .contact-box { background:#0f2521; border:2px solid var(--green); border-radius:10px; padding:22px; margin:30px 0; }
+    footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.95rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary Navigation">
+        <a class="brand" href="https://audiorealm.github.io/">AudioRealm</a>
+        <ul class="nav-links">
+          <li><a href="#software">Software Directory</a></li>
+          <li><a href="#about">About AudioRealm</a></li>
+          <li><a href="#contact">Contact &amp; Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">AudioRealm — Screen-Reader-First Windows Software</h1>
+      <p class="lead">
+        Welcome to <strong>AudioRealm</strong>, an independent software studio creating fast, zero-installation Windows applications,
+        accessibility testing tools, and audio-first utilities built with full <strong>NVDA</strong> &amp; keyboard support.
+      </p>
+    </section>
+
+    <section id="software" aria-labelledby="software-heading">
+      <h2 id="software-heading">Available Software Releases</h2>
+
+      <article class="software-card" aria-labelledby="accesslens-title">
+        <span class="badge">v1.0.0 &bull; Windows 64-bit &bull; Free Trial + Pro</span>
+        <h3 id="accesslens-title">1. AccessLens — Screen-Reader &amp; WCAG Website Accessibility Auditor</h3>
+        <p>
+          Scan any live website for WCAG &amp; screen-reader blockers, preview what <strong>NVDA</strong> speaks aloud,
+          copy instant HTML fix snippets, and export professional HTML &amp; Text client audit reports. Zero setup required.
+        </p>
+        <ul>
+          <li><strong>Free Trial:</strong> 7 Days or 5 Single-Page Quick Scans</li>
+          <li><strong>Pro Monthly:</strong> Unlimited Audits, 5/15/30-Page Site Crawls, HTML &amp; Text Reports</li>
+        </ul>
+        <div class="cta-group">
+          <a class="btn-primary" href="https://github.com/audiorealm/AccessLens/releases/latest/download/AccessLens.zip">Download AccessLens.zip (17.9 MB)</a>
+          <a class="btn-secondary" href="https://audiorealm.github.io/AccessLens/">AccessLens Product Page</a>
+          <a class="btn-secondary" href="https://github.com/audiorealm/AccessLens/releases/tag/v1.0.0">GitHub Release v1.0.0</a>
+        </div>
+      </article>
+
+      <div class="grid">
+        <div class="card">
+          <h3>More Software Coming Soon</h3>
+          <p>AudioRealm is actively building new standalone security utilities, NVDA productivity tools, and audio-first software. Bookmark this page for upcoming releases.</p>
+        </div>
+        <div class="card">
+          <h3>Built for Real Accessibility</h3>
+          <p>Every AudioRealm release is tested directly with NVDA and full keyboard navigation—no inaccessible bloat or cluttered dashboards.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="card" aria-labelledby="about-heading">
+      <h2 id="about-heading">About AudioRealm</h2>
+      <p>
+        AudioRealm is founded by <strong>Salman Ali</strong>, an accessibility tester and Windows software creator focused on practical, standalone tools that work reliably out of the box for both blind users and developer teams worldwide.
+      </p>
+    </section>
+
+    <section id="contact" class="contact-box" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Direct Contact, Licenses &amp; Custom Software</h2>
+      <p>For Pro Monthly License keys, renewals, or support:</p>
+      <p><strong>Developer:</strong> Salman Ali &bull; <strong>WhatsApp:</strong> <code>03339922355</code> (<code>+92 333 9922355</code>)</p>
+      <p><a class="btn-primary" href="https://wa.me/923339922355?text=Assalamualaikum%20Salman%20Ali%2C%20I%20visited%20AudioRealm%20website%20and%20want%20to%20connect.">Message Salman Ali on WhatsApp</a></p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2026 AudioRealm by Salman Ali (WhatsApp: 03339922355). Hosted on <a href="https://github.com/audiorealm">GitHub</a>.</p>
+  </footer>
+</body>
+</html>

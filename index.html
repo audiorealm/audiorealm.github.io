@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AudioRealm — Screen-Reader-First Windows Software, Privacy &amp; Accessibility Tools</title>
-  <meta name="description" content="AudioRealm builds standalone, NVDA-accessible Windows software: AccessLens WCAG Auditor, SafePDF Redactor, ZeroTrace Metadata Scrubber, WebSlim Image Compressor, and TradePulse Pro." />
+  <meta name="description" content="AudioRealm builds standalone, NVDA-accessible Windows software: AccessLens WCAG Auditor, SafePDF Redactor, ZeroTrace Metadata Scrubber, WebSlim Image Compressor, and TradePulse Pro Trading Terminal." />
   <meta property="og:title" content="AudioRealm — Accessible Windows Software Suite" />
-  <meta property="og:description" content="Standalone Windows tools built for accessibility, privacy, PDF redaction, web optimization, and market intelligence." />
+  <meta property="og:description" content="Standalone Windows tools built for accessibility, privacy, PDF redaction, web optimization, and multi-exchange trading." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://audiorealm.github.io/" />
   <link rel="canonical" href="https://audiorealm.github.io/" />
   <style>
-    :root { --bg:#090f1c; --card:#121b2e; --text:#f4f7fd; --muted:#b8c4db; --accent:#38bdf8; --green:#22c55e; --border:#24324d; }
+    :root { --bg:#090f1c; --card:#121b2e; --card2:#17223a; --text:#f4f7fd; --muted:#b8c4db; --accent:#38bdf8; --green:#22c55e; --gold:#f59e0b; --red:#ef4444; --border:#24324d; }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
     .skip-link { position:absolute; left:-9999px; top:0; background:var(--accent); color:#04101d; padding:10px 16px; font-weight:700; z-index:1000; }
     .skip-link:focus { left:12px; top:12px; }
     a { color:var(--accent); }
@@ -29,12 +29,21 @@
     .software-card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; margin:20px 0; }
     .featured { border:2px solid var(--accent); }
     .software-card h3 { margin-top:0; color:var(--accent); }
+    .software-card h4 { color:var(--gold); margin:20px 0 8px; font-size:1.12rem; }
     .badge { display:inline-block; background:#172e47; color:var(--accent); border:1px solid var(--accent); padding:3px 10px; border-radius:999px; font-size:0.85rem; font-weight:700; margin-bottom:10px; }
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:20px; }
     .cta-group { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
     .btn-primary { display:inline-block; background:var(--accent); color:#04101d; padding:12px 20px; border-radius:8px; font-weight:800; text-decoration:none; }
     .btn-secondary { display:inline-block; background:transparent; color:var(--text); border:2px solid var(--accent); padding:10px 18px; border-radius:8px; font-weight:700; text-decoration:none; }
+    .guide-section { margin-top:26px; padding-top:20px; border-top:1px solid var(--border); }
+    .warn-box { background:#271519; border:2px solid var(--red); border-radius:10px; padding:16px; margin:16px 0; }
+    .tip-box { background:#0f2521; border:2px solid var(--green); border-radius:10px; padding:16px; margin:16px 0; }
     .contact-box { background:#0f2521; border:2px solid var(--green); border-radius:10px; padding:22px; margin:28px 0; }
+    ul li, ol li { margin-bottom:7px; }
+    code { background:#0a1222; padding:2px 6px; border-radius:4px; color:#fde047; }
+    table { width:100%; border-collapse:collapse; margin:14px 0; }
+    th, td { border:1px solid var(--border); padding:9px 11px; text-align:left; vertical-align:top; }
+    th { background:var(--card2); color:var(--accent); }
     footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:0.95rem; }
   </style>
 </head>
@@ -46,6 +55,7 @@
         <a class="brand" href="https://audiorealm.github.io/">AudioRealm</a>
         <ul class="nav-links">
           <li><a href="#software">All Software (5)</a></li>
+          <li><a href="#app5">TradePulse Pro &amp; Guide</a></li>
           <li><a href="guides.html">Guides &amp; Tutorials</a></li>
           <li><a href="#about">About AudioRealm</a></li>
           <li><a href="#contact">Support &amp; Licenses</a></li>
@@ -58,7 +68,7 @@
     <section class="hero" aria-labelledby="hero-heading">
       <h1 id="hero-heading">AudioRealm — Screen-Reader-First Windows Software Suite</h1>
       <p class="lead">
-        Zero-installation, 100% NVDA-accessible Windows tools built for accessibility testing, offline PDF redaction, privacy metadata scrubbing, unlimited image optimization, and smart multi-exchange market intelligence.
+        Zero-installation, 100% NVDA-accessible Windows tools built for accessibility testing, offline PDF redaction, privacy metadata scrubbing, unlimited image optimization, and smart multi-exchange trading.
       </p>
     </section>
 
@@ -106,11 +116,108 @@
       </article>
 
       <article class="software-card" aria-labelledby="app5">
-        <span class="badge">v2.1.0 &bull; 7-Day Free Trial + Pro</span>
+        <span class="badge">v2.1.0 &bull; 7-Day Free Trial + Pro &bull; Windows 64-bit</span>
         <h3 id="app5">5. TradePulse Pro — Multi-Exchange Crypto, Gold &amp; Forex Terminal</h3>
-        <p>Live market scanner, 500-candle historical backtester, $10k Practice Bot, Binance/Testnet/Bybit/MEXC Spot execution with server OCO SL/TP protection, 14 broker API portals, and NVDA voice alerts.</p>
+        <p>
+          Scan live Crypto, Gold &amp; Forex markets, practice risk-free with a $10,000 virtual Auto-Bot, backtest 500 historical candles, and trade live or on Testnet directly inside the app via <strong>Binance, Bybit &amp; MEXC</strong> with automatic exchange-side OCO Stop-Loss protection—100% keyboard and NVDA screen-reader accessible.
+        </p>
         <div class="cta-group">
-          <a class="btn-primary" href="https://audiorealm.github.io/TradePulsePro/">Product Page &amp; Complete A-to-Z Guide</a>
+          <a class="btn-primary" href="https://github.com/audiorealm/TradePulsePro/releases/latest/download/TradePulsePro.zip">Download TradePulsePro.zip</a>
+        </div>
+
+        <div class="guide-section" aria-labelledby="tp-guide-heading">
+          <h3 id="tp-guide-heading">Complete A-to-Z Beginner &amp; Pro Guide for TradePulse Pro</h3>
+          <p>Never traded before in your life? Follow this step-by-step guide from zero knowledge to safe automated and manual trading—every single screen and every single option is explained below.</p>
+
+          <h4>Part 1: Trading Basics (Zero Knowledge Needed)</h4>
+          <ul>
+            <li><strong>What is a Pair (Example: <code>BTCUSDT</code>, <code>PAXGUSDT</code>, <code>EURUSDT</code>)?</strong> The first name is the asset you buy or sell (<code>BTC</code> = Bitcoin, <code>PAXG</code> = physical Gold per ounce, <code>EUR</code> = Euro). <code>USDT</code> is Digital US Dollar (~$1). So <code>BTCUSDT = 46,400</code> means 1 Bitcoin costs $46,400.</li>
+            <li><strong>Candlesticks (Green vs Red):</strong> A <strong>Green Candle</strong> means price went <strong>UP</strong> during that interval (e.g., 15 minutes). A <strong>Red Candle</strong> means price went <strong>DOWN</strong>. Thin lines above/below are called <strong>Wicks</strong>—a long bottom wick shows buyers defending support.</li>
+            <li><strong>Buy (Long) vs Sell:</strong> You buy low (e.g. $100) and sell higher (e.g. $115) = <strong>+$15 Profit</strong>.</li>
+            <li><strong>Stop-Loss (SL) — Your Safety Airbag:</strong> Automatic exit price below your buy price so a sudden crash never wipes out your money. Example: buy at $100 with SL at $98 = maximum loss locked at -$2.</li>
+            <li><strong>Take-Profit (TP1 / TP2):</strong> Target price above your buy price where profit automatically locks into cash.</li>
+            <li><strong>OCO (One-Cancels-the-Other):</strong> Places BOTH Stop-Loss and Take-Profit directly on Binance's servers at the same time. Even if your PC or Wi-Fi shuts off, Binance still protects your money!</li>
+            <li><strong>Why Risk:Reward Creates Profit:</strong> If you risk $10 per loss (SL) and target +$18 to +$30 per win (TP1/TP2), even winning only 5 out of 10 trades gives +$90 won minus $50 lost = <strong>+$40 Net Profit</strong>.</li>
+          </ul>
+
+          <h4>Part 2: Every Single Screen &amp; Option Explained (Zero Option Left Out)</h4>
+          <p>At the top of TradePulse Pro you have the <strong>Menu Bar</strong> (<code>File</code>, <code>Workspace</code>, <code>Trading</code>, <code>Help</code>) and <strong>4 Live Header Cards</strong> showing live BTC/Gold/USD-PKR prices, Practice Equity, Active Broker Connection, and Trial/Pro License Status. On the left sidebar are all <strong>7 Screens</strong>:</p>
+
+          <p><strong>1. Live Markets Screen:</strong></p>
+          <table>
+            <thead><tr><th>Option / Column</th><th>Exact Meaning &amp; How to Use It</th></tr></thead>
+            <tbody>
+              <tr><td><code>Search Coin</code></td><td>Type <code>BTC</code>, <code>SOL</code>, <code>PAXG</code> (Gold), or <code>EUR</code> to filter the table immediately.</td></tr>
+              <tr><td><code>Interval (1m, 5m, 15m, 1h, 4h)</code></td><td>Time length of each candle. Best for Crypto Spot: <code>15m</code> or <code>1h</code>. Use <code>1m</code> or <code>5m</code> only for fast scalping or Quotex CALL/PUT signals.</td></tr>
+              <tr><td><code>Refresh</code> &amp; <code>Auto 30s</code></td><td>Refreshes live market prices &amp; recalculates all signals automatically every 30 seconds.</td></tr>
+              <tr><td><code>Quotex CALL/PUT</code> Checkbox</td><td>Switches labels from Buy/Sell to <code>CALL (UP)</code> / <code>PUT (DOWN)</code> for sighted binary traders. (Blind users should use Binance/Bybit/MEXC inside this app instead—see Part 4 below.)</td></tr>
+              <tr><td><code>Buy (Demo)</code> / <code>Sell (Demo)</code></td><td>Opens a risk-free practice trade on the selected coin using your $10,000 virtual cash.</td></tr>
+              <tr><td><code>Speak Signal</code></td><td>Reads aloud the selected coin's live price, signal, confidence %, pattern, Support, Stop-Loss, and Take-Profit.</td></tr>
+              <tr><td><code>Price (USD)</code> &amp; <code>Price (PKR)</code></td><td>Shows exact price in US Dollars plus instant conversion to Pakistani Rupees using live exchange rates.</td></tr>
+              <tr><td><code>24h %</code></td><td>Percentage price movement over the last 24 hours.</td></tr>
+              <tr><td><code>RSI(14)</code></td><td>Momentum meter from 0 to 100. Below <code>30</code> = Oversold (cheap zone); above <code>75</code> = Overbought (risky to buy late).</td></tr>
+              <tr><td><code>Macro</code></td><td>Checks the higher timeframe trend (<code>1H</code> or <code>4H</code>). If 15m flashes Buy while the 1H trend is crashing (<code>HTF BEARISH</code>), the <strong>Anti-Trap Guard</strong> changes signal to <code>BLOCKED (COUNTER-TREND)</code> so you don't catch falling knives!</td></tr>
+              <tr><td><code>Signal</code> &amp; <code>Conf %</code></td><td><code>STRONG BUY</code>, <code>BUY</code>, <code>HOLD / NEUTRAL</code>, <code>SELL</code>, or <code>STRONG SELL</code> with 0–100% strength score.</td></tr>
+              <tr><td><code>Stop-Loss</code> &amp; <code>Target TP1</code></td><td>Auto-calculated from market ATR volatility (minimum 0.8%, safety-capped at 4.5%).</td></tr>
+              <tr><td><code>Key Drivers</code> &amp; Chart</td><td>Shows Blue <code>EMA9</code>, Gold <code>EMA21</code>, Green dashed Support, Red dashed Resistance, and patterns (<code>Bullish Engulfing</code>, <code>Hammer Pin Bar</code>, <code>Shooting Star</code>, <code>Volume Surge</code>).</td></tr>
+            </tbody>
+          </table>
+
+          <p><strong>2. Portfolio &amp; Auto-Bot Screen:</strong></p>
+          <ul>
+            <li><strong>Start / Stop Auto-Trading Bot:</strong> Turns the automated trading engine ON or OFF.</li>
+            <li><strong>Send Auto-Bot Orders to Connected Exchange:</strong> When checked AND an API exchange (Binance Testnet/Live, Bybit, MEXC) is connected on Screen 3, the bot places real exchange Buy + protective OCO SL/TP orders automatically on high-confidence aligned signals; otherwise it practices on your $10k Paper balance.</li>
+            <li><strong>Risk % (Recommended <code>1.0%</code>–<code>1.5%</code>):</strong> How much equity is risked if Stop-Loss hits. Beginners should keep this at 1%–1.5%.</li>
+            <li><strong>Min Conf (Recommended <code>72</code>–<code>75</code>):</strong> Minimum signal confidence score required before the Auto-Bot enters a trade.</li>
+            <li><strong>Max Trades (Recommended <code>2</code>–<code>3</code>):</strong> Maximum simultaneous open trades allowed so your balance never over-commits.</li>
+            <li><strong>Close Selected / Export CSV / Reset $10k:</strong> Close a virtual position anytime, export your complete trade journal for Excel, or reset your virtual $10,000 practice account.</li>
+            <li><strong>3% Daily Loss Kill-Switch:</strong> If closed losses in one day hit 3% (or your custom Daily Loss Cap), the Auto-Bot halts new entries automatically for capital safety.</li>
+            <li><strong>Open Positions, Closed History &amp; Activity Feed:</strong> Live tables tracking Entry Price, Live Price, Allocated USD, Stop-Loss, Take-Profit, Unrealized/Realized PnL, and timestamped execution logs.</li>
+          </ul>
+
+          <p><strong>3. Real Exchange Trading Screen (Binance, Binance Testnet, Bybit, MEXC):</strong></p>
+          <ul>
+            <li><strong>Platform Dropdown:</strong> Switch between <code>Practice Paper Only</code>, <code>Binance Global (Live Spot + Auto OCO)</code>, <code>Binance Spot Testnet (Free Practice API)</code>, <code>Bybit Global (v5)</code>, <code>Bybit Testnet</code>, and <code>MEXC Global</code>.</li>
+            <li><strong>Get API Key Button:</strong> Opens the selected exchange's official API creation portal in your browser.</li>
+            <li><strong>API Key &amp; API Secret:</strong> Encrypted on your PC with <strong>Windows DPAPI</strong> (never readable on another computer). <strong>Important Security Rule:</strong> Enable <em>Spot Trading ONLY</em> — NEVER enable <em>Withdrawals</em> when creating API keys!</li>
+            <li><strong>Max Order ($) &amp; Daily Loss Cap ($):</strong> Hard safety ceiling blocking any order above your chosen dollar limit.</li>
+            <li><strong>Save &amp; Connect / Refresh Wallet / Remove Keys:</strong> Saves DPAPI vault, downloads your real Free &amp; Locked coin balances, and lists active open exchange orders.</li>
+            <li><strong>Trading Pair / USDT Spend Amount / Take-Profit Target / Stop-Loss Guard:</strong> Auto-fills whenever you click a coin in Screen 1 (or type any pair manually).</li>
+            <li><strong>Spot BUY + OCO:</strong> Buys your exact USDT amount at market, subtracts actual exchange fee from executed quantity, rounds cleanly to exchange <code>LOT_SIZE</code> / <code>tickSize</code> filters, and places Binance server OCO Stop-Loss + Take-Profit orders.</li>
+            <li><strong>Spot SELL Asset:</strong> Immediately sells all free available balance of the selected coin back into USDT.</li>
+            <li><strong>Cancel Order:</strong> Cancels any selected open order (if your coin balance is locked in an OCO order, cancel the OCO first before Spot Selling).</li>
+            <li><strong>Speak Wallet:</strong> Reads your connected platform, free &amp; locked USDT/crypto balances, and active open orders aloud for screen-reader users.</li>
+          </ul>
+
+          <p><strong>4. Brokers &amp; Get API Keys Screen (14 Global Platforms):</strong></p>
+          <p>Lists <strong>14 major world platforms</strong> (Binance Live, Binance Testnet, Bybit Live, Bybit Testnet, MEXC, KuCoin, OKX, Gate.io, Bitget, Kraken, Coinbase Advanced, OANDA Forex, Quotex, Pocket Option) with <strong>Open Official API Website</strong>, <strong>Copy Official Portal Link</strong>, <strong>Use This Exchange Now</strong>, permission checklist, and <strong>Test All Connections</strong> live latency check.</p>
+
+          <p><strong>5. Strategy Backtester Screen:</strong></p>
+          <p>Pick any <code>Coin</code>, <code>Interval</code> (5m–4h), <code>History</code> (200 or 500 past candles), <code>Risk %</code>, and <code>Min Conf</code>, then click <strong>Run Strategy Backtest</strong>. It simulates trades candle-by-candle on real past Binance data (including 0.1% spot fee per side) and displays <strong>Win Rate %</strong>, <strong>Profit Factor</strong> (look for <code>&gt; 1.20</code>), and <strong>Max Drawdown %</strong> so you verify profitability BEFORE risking real funds.</p>
+
+          <p><strong>6. Forex &amp; Risk Calculator Screen:</strong></p>
+          <p>Displays live <code>USD/PKR</code>, <code>EUR</code>, <code>GBP</code>, <code>AED</code>, <code>SAR</code>, and physical <code>Gold/Oz</code> rates. Enter your Balance, Risk %, Entry, Stop-Loss, and Take-Profit and click <strong>Calculate Exact Position</strong> to see exact units to buy, capital needed in USD &amp; PKR, target profit, and Risk:Reward ratio.</p>
+
+          <p><strong>7. Voice &amp; Pro License Screen:</strong></p>
+          <p>Toggle spoken <code>BUY/SELL</code> alerts, audio tones, and row-select speech reading. Shows your motherboard/CPU-locked <strong>Hardware ID (<code>HW-...</code>)</strong>, remaining 7-day Free Trial days, and Pro License key activation box (<code>TRP2-...</code> signed with un-keygenable RSA-1024).</p>
+
+          <h4>Part 3: Beginner's Step-by-Step Safe Profit Roadmap</h4>
+          <ol>
+            <li><strong>Day 1 — Test History First:</strong> Open <strong>Strategy Backtester</strong> and run 500-candle backtests on <code>BTCUSDT</code>, <code>ETHUSDT</code>, and <code>SOLUSDT</code> (<code>15m</code> and <code>1h</code>). Pick pairs with Profit Factor above <code>1.15</code> and practice on the virtual $10,000 Paper account.</li>
+            <li><strong>Days 2–3 — Practice Real API on Binance Spot Testnet:</strong> Open <strong>Real Exchange Trading</strong>, pick <code>Binance Spot Testnet</code>, click <strong>Get API Key</strong>, log in with GitHub on <code>testnet.binance.vision</code>, create HMAC keys, paste into TradePulse Pro, click <strong>Save &amp; Connect</strong>, and practice `$15–$25` demo trades with OCO SL/TP.</li>
+            <li><strong>Real Trading Rules (When Ready):</strong> Create a Live key on Binance/Bybit/MEXC with <strong>Withdrawals DISABLED</strong>, start with small <code>Max Order ($15–$30)</code>, keep <code>Risk %</code> at <code>1%–1.5%</code>, and NEVER delete your Stop-Loss!</li>
+          </ol>
+
+          <h4>Part 4: For Blind &amp; NVDA Screen-Reader Users</h4>
+          <p>Platforms like <strong>Quotex</strong> use inaccessible visual canvas charts and offer no official API (auto-bots risk account bans), so blind users should NOT risk money on binary option sites. Instead, once you paste your <strong>Binance, Bybit, or MEXC API key</strong> inside TradePulse Pro once, you never need visual website charts again—use <strong>Speak Signal</strong>, <strong>Speak Wallet</strong>, <strong>Spot BUY + OCO</strong>, <strong>Spot SELL Asset</strong>, and automatic <code>System.Speech</code> voice announcements with 100% keyboard/NVDA access.</p>
+
+          <div class="warn-box">
+            <strong>Honest Trading Notice:</strong> TradePulse Pro provides quantitative technical analysis, 500-candle backtesting, Binance server-side OCO Stop-Losses, and a 3% Daily Loss Kill-Switch—but no software can predict breaking global news or guarantee 100% winning trades. Never risk rent, loan, or essential living money, and always test on Practice &amp; Testnet first.
+          </div>
+
+          <div class="tip-box">
+            <strong>7-Day Free Trial &amp; Lifetime Pro License (PKR NayaPay &amp; International USD):</strong> Copy your <code>Hardware ID</code> from the <em>Voice &amp; Pro License</em> screen inside the app and send it on WhatsApp to <strong>Salman Ali</strong> (<code>03339922355</code> / <code>+92 333 9922355</code>) to get your hardware-locked <code>TRP2-...</code> Pro License key.
+          </div>
         </div>
       </article>
 

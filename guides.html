@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guides &amp; Tutorials — AudioRealm (NVDA, WCAG, PDF Privacy &amp; Speed)</title>
+  <meta name="description" content="Practical step-by-step guides by AudioRealm on NVDA website accessibility testing, permanent PDF redaction, stripping EXIF GPS metadata, and bulk WebP compression." />
+  <link rel="canonical" href="https://audiorealm.github.io/guides.html" />
+  <style>
+    :root { --bg:#090f1c; --card:#121b2e; --text:#f4f7fd; --muted:#b8c4db; --accent:#38bdf8; --border:#24324d; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
+    .skip-link { position:absolute; left:-9999px; top:0; background:var(--accent); color:#04101d; padding:10px 16px; font-weight:700; }
+    .skip-link:focus { left:12px; top:12px; }
+    a { color:var(--accent); }
+    a:focus { outline:3px solid #fde047; outline-offset:2px; }
+    .container { max-width:940px; margin:0 auto; padding:24px 18px; }
+    header { border-bottom:1px solid var(--border); padding:16px 0; }
+    nav { display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:space-between; }
+    .brand { font-size:1.4rem; font-weight:800; color:var(--text); text-decoration:none; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:16px; list-style:none; margin:0; padding:0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:22px; margin:22px 0; }
+    .card h2 { margin-top:0; color:var(--accent); }
+    .btn { display:inline-block; background:var(--accent); color:#04101d; padding:11px 18px; border-radius:8px; font-weight:800; text-decoration:none; margin-top:10px; }
+    footer { border-top:1px solid var(--border); padding:22px 0; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary Navigation">
+        <a class="brand" href="https://audiorealm.github.io/">AudioRealm</a>
+        <ul class="nav-links">
+          <li><a href="https://audiorealm.github.io/">All Software (4)</a></li>
+          <li><a href="#nvda-guide">NVDA Testing</a></li>
+          <li><a href="#pdf-redact">PDF Redaction</a></li>
+          <li><a href="#metadata-privacy">GPS Privacy</a></li>
+          <li><a href="#webp-speed">WebP Speed</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>AudioRealm Guides &amp; Practical Tutorials</h1>
+    <p>Step-by-step guides for accessibility testers, blind Windows users, freelancers, and web developers.</p>
+
+    <article id="nvda-guide" class="card" aria-labelledby="g1">
+      <h2 id="g1">1. How to Test Any Website with NVDA Screen Reader in 60 Seconds</h2>
+      <p>Automated checkers often tell developers a page passes even when blind users hear "unlabeled button" or "graphic 42." Follow this quick workflow:</p>
+      <ol>
+        <li>Check page landmarks, language tag (<code>lang="en"</code>), and heading hierarchy (<code>H1</code> through <code>H3</code>).</li>
+        <li>Verify every icon button and image link has a real text label or <code>alt</code> description.</li>
+        <li>Run <strong>AccessLens</strong> to simulate exact NVDA speech announcements and copy ready-made HTML fixes.</li>
+      </ol>
+      <a class="btn" href="https://audiorealm.github.io/AccessLens/">Get AccessLens for Windows</a>
+    </article>
+
+    <article id="pdf-redact" class="card" aria-labelledby="g2">
+      <h2 id="g2">2. Why Drawing Black Boxes Over PDFs Is Unsafe (And How to Redact Properly)</h2>
+      <p>Many free online PDF editors simply draw a black rectangle over sensitive text like phone numbers, IDs, or bank IBANs—meaning anyone can still highlight and copy the hidden text underneath!</p>
+      <p>True redaction permanently removes the underlying text bytes from the PDF structure and strips hidden XMP/Author metadata. Use an offline tool like <strong>SafePDF</strong> so private statements never leave your computer.</p>
+      <a class="btn" href="https://audiorealm.github.io/SafePDF/">Download Free SafePDF</a>
+    </article>
+
+    <article id="metadata-privacy" class="card" aria-labelledby="g3">
+      <h2 id="g3">3. Hidden GPS &amp; Author Data Inside Your Photos, Word Docs &amp; MP3s</h2>
+      <p>Every smartphone photo can embed exact GPS latitude/longitude coordinates, and Word or PDF files often store your full computer username, company name, and editing software.</p>
+      <p>Before sending client deliverables or posting files online, scan your folder offline with <strong>ZeroTrace</strong> to inspect risk levels and generate clean, metadata-free copies.</p>
+      <a class="btn" href="https://audiorealm.github.io/ZeroTrace/">Download Free ZeroTrace</a>
+    </article>
+
+    <article id="webp-speed" class="card" aria-labelledby="g4">
+      <h2 id="g4">4. How to Convert Hundreds of PNG &amp; JPG Images to WebP Offline (No 20-File Limit)</h2>
+      <p>Converting heavy PNG screenshots and product photos to WebP can shrink page weight by 60%–85% while keeping sharp quality—without uploading client assets to online compressors with strict file limits.</p>
+      <p>Use <strong>WebSlim</strong> to batch-convert unlimited folders offline, resize wide images, and strip camera EXIF tags automatically.</p>
+      <a class="btn" href="https://audiorealm.github.io/WebSlim/">Download Free WebSlim</a>
+    </article>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2026 <a href="https://audiorealm.github.io/">AudioRealm</a> by Salman Ali (WhatsApp: 03339922355)</p>
+  </footer>
+</body>
+</html>

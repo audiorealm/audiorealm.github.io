@@ -3,25 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Guides &amp; Tutorials — AudioRealm (NVDA, WCAG, PDF Privacy &amp; Speed)</title>
-  <meta name="description" content="Practical step-by-step guides by AudioRealm on NVDA website accessibility testing, permanent PDF redaction, stripping EXIF GPS metadata, and bulk WebP compression." />
+  <title>Complete User Guides &amp; Tutorials (All 6 Apps) — AudioRealm</title>
+  <meta name="description" content="Complete step-by-step Windows setup and usage tutorials for all 6 AudioRealm screen-reader-first applications: AccessLens, SafePDF, ZeroTrace, WebSlim, TradePulse Pro, and ClipScribe Studio Pro." />
   <link rel="canonical" href="https://audiorealm.github.io/guides.html" />
   <style>
-    :root { --bg:#090f1c; --card:#121b2e; --text:#f4f7fd; --muted:#b8c4db; --accent:#38bdf8; --border:#24324d; }
+    :root { --bg:#090f1c; --card:#121b2e; --card2:#16223b; --text:#f4f7fd; --muted:#b8c4db; --accent:#38bdf8; --green:#10b981; --border:#24324d; }
     * { box-sizing:border-box; }
     body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
     .skip-link { position:absolute; left:-9999px; top:0; background:var(--accent); color:#04101d; padding:10px 16px; font-weight:700; }
     .skip-link:focus { left:12px; top:12px; }
     a { color:var(--accent); }
-    a:focus { outline:3px solid #fde047; outline-offset:2px; }
-    .container { max-width:940px; margin:0 auto; padding:24px 18px; }
-    header { border-bottom:1px solid var(--border); padding:16px 0; }
+    a:focus, button:focus { outline:3px solid #fde047; outline-offset:2px; }
+    .container { max-width:980px; margin:0 auto; padding:24px 18px; }
+    header { border-bottom:1px solid var(--border); padding:16px 0; background:#070c17; }
     nav { display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:space-between; }
     .brand { font-size:1.4rem; font-weight:800; color:var(--text); text-decoration:none; }
-    .nav-links { display:flex; flex-wrap:wrap; gap:16px; list-style:none; margin:0; padding:0; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:14px; list-style:none; margin:0; padding:0; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:22px; margin:22px 0; }
     .card h2 { margin-top:0; color:var(--accent); }
-    .btn { display:inline-block; background:var(--accent); color:#04101d; padding:11px 18px; border-radius:8px; font-weight:800; text-decoration:none; margin-top:10px; }
+    .card h3 { color:#f8fafc; margin-top:16px; }
+    .note-box { background:var(--card2); border-left:4px solid var(--green); padding:14px 16px; border-radius:6px; margin:14px 0; }
+    .btn { display:inline-block; background:var(--accent); color:#04101d; padding:10px 16px; border-radius:8px; font-weight:800; text-decoration:none; margin-top:10px; margin-right:10px; }
+    .btn-sec { display:inline-block; background:#1e293b; color:var(--text); border:1px solid var(--border); padding:10px 16px; border-radius:8px; font-weight:700; text-decoration:none; margin-top:10px; }
+    code { background:#0a1222; padding:2px 6px; border-radius:4px; color:#fde047; }
+    ol li, ul li { margin-bottom:7px; }
     footer { border-top:1px solid var(--border); padding:22px 0; color:var(--muted); }
   </style>
 </head>
@@ -32,55 +37,129 @@
       <nav aria-label="Primary Navigation">
         <a class="brand" href="https://audiorealm.github.io/">AudioRealm</a>
         <ul class="nav-links">
-          <li><a href="https://audiorealm.github.io/">All Software (5)</a></li>
-          <li><a href="#nvda-guide">NVDA Testing</a></li>
-          <li><a href="#pdf-redact">PDF Redaction</a></li>
-          <li><a href="#metadata-privacy">GPS Privacy</a></li>
-          <li><a href="#webp-speed">WebP Speed</a></li>
+          <li><a href="https://audiorealm.github.io/">Home (All 6 Apps)</a></li>
+          <li><a href="#how-to-run">ZIP Setup</a></li>
+          <li><a href="#nvda-guide">1. AccessLens</a></li>
+          <li><a href="#pdf-redact">2. SafePDF</a></li>
+          <li><a href="#metadata-privacy">3. ZeroTrace</a></li>
+          <li><a href="#webp-speed">4. WebSlim</a></li>
+          <li><a href="#tradepulse-guide">5. TradePulse Pro</a></li>
+          <li><a href="#clipscribe-guide">6. ClipScribe Pro</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main-content" class="container">
-    <h1>AudioRealm Guides &amp; Practical Tutorials</h1>
-    <p>Step-by-step guides for accessibility testers, blind Windows users, freelancers, and web developers.</p>
+    <h1>AudioRealm Complete User Guides &amp; Tutorials (All 6 Apps)</h1>
+    <p>Step-by-step setup and usage manuals for every Windows tool in the AudioRealm suite—written clearly for NVDA screen-reader users, blind professionals, developers, and creators.</p>
+
+    <section id="how-to-run" class="card" aria-labelledby="setup-h">
+      <h2 id="setup-h">Quick Start: How to Run AudioRealm <code>.zip</code> Tools on Windows</h2>
+      <p>Every AudioRealm tool ships as a clean, portable Windows <code>.zip</code> package (no internet installer or bloated setup wizard required).</p>
+      <ol>
+        <li>Download the <code>.zip</code> file for the tool you want from <a href="https://audiorealm.github.io/">audiorealm.github.io</a> or the download buttons below.</li>
+        <li>Right-click (or press <code>Applications / Shift+F10</code>) on the downloaded <code>.zip</code> file and choose <strong>Extract All...</strong> &rarr; press <strong>Extract</strong>.</li>
+        <li>Open the extracted folder and launch the <code>.exe</code> file (for example <code>AccessLens.exe</code>, <code>SafePDF.exe</code>, <code>TradePulsePro.exe</code>, or <code>ClipScribePro.exe</code>).</li>
+        <li>If Windows SmartScreen asks for confirmation on first run, select <strong>More info</strong> &rarr; <strong>Run anyway</strong>.</li>
+        <li><strong>Keyboard &amp; NVDA Navigation:</strong> Use <code>Tab</code> / <code>Shift+Tab</code> to move between controls, <code>Ctrl+Tab</code> (or Arrow keys on sidebar/tab lists) to switch tabs, and <code>Enter</code> / <code>Space</code> to press buttons.</li>
+      </ol>
+      <div class="note-box">
+        <strong>Pro Activation (AccessLens, TradePulse Pro &amp; ClipScribe Studio Pro):</strong> Each paid tool includes a <strong>7-Day Free Trial</strong>. To activate Monthly or Yearly Pro access, open the License tab inside the app, copy your <code>Hardware ID</code> / <code>Device ID</code>, and send it on WhatsApp to <strong>Salman Ali</strong> (<code>+92 333 9922355</code>).
+      </div>
+    </section>
 
     <article id="nvda-guide" class="card" aria-labelledby="g1">
-      <h2 id="g1">1. How to Test Any Website with NVDA Screen Reader in 60 Seconds</h2>
-      <p>Automated checkers often tell developers a page passes even when blind users hear "unlabeled button" or "graphic 42." Follow this quick workflow:</p>
+      <h2 id="g1">1. AccessLens — Screen-Reader &amp; WCAG Website Accessibility Auditor</h2>
+      <p><strong>Purpose:</strong> Scan any live website URL for WCAG issues, hear realistic NVDA-style spoken output, copy ready-made HTML fix snippets, and export client-ready HTML or Text accessibility reports.</p>
+      <h3>Step-by-Step Guide:</h3>
       <ol>
-        <li>Check page landmarks, language tag (<code>lang="en"</code>), and heading hierarchy (<code>H1</code> through <code>H3</code>).</li>
-        <li>Verify every icon button and image link has a real text label or <code>alt</code> description.</li>
-        <li>Run <strong>AccessLens</strong> to simulate exact NVDA speech announcements and copy ready-made HTML fixes.</li>
+        <li>Open <code>AccessLens.exe</code> on the default <strong>Audit &amp; Scanner</strong> tab.</li>
+        <li>Type or paste the target website URL and press <strong>Start Audit</strong>.</li>
+        <li>Navigate the issues list with Up/Down arrows to read severity, WCAG rule, affected HTML tag, and exact NVDA screen-reader announcement.</li>
+        <li>Press <strong>Copy Fix Snippet</strong> to copy repaired HTML directly to your clipboard, or click <strong>Export HTML Report</strong> / <strong>Export Text Report</strong> to save a full audit for your client.</li>
+        <li>To unlock Pro scanning/exports after your 7-day trial, switch to the <strong>Paid &amp; License (Salman Ali)</strong> tab, click <strong>Copy Device ID</strong> (<code>AL-...</code>), send it to Salman Ali on WhatsApp, and paste your <code>AL1-...</code> key into <strong>Activate License</strong>.</li>
       </ol>
-      <a class="btn" href="https://audiorealm.github.io/AccessLens/">Get AccessLens for Windows</a>
+      <a class="btn" href="https://github.com/audiorealm/AccessLens/releases/latest/download/AccessLens.zip">Download AccessLens.zip</a>
+      <a class="btn-sec" href="https://audiorealm.github.io/AccessLens/">Product Page</a>
     </article>
 
     <article id="pdf-redact" class="card" aria-labelledby="g2">
-      <h2 id="g2">2. Why Drawing Black Boxes Over PDFs Is Unsafe (And How to Redact Properly)</h2>
-      <p>Many free online PDF editors simply draw a black rectangle over sensitive text like phone numbers, IDs, or bank IBANs—meaning anyone can still highlight and copy the hidden text underneath!</p>
-      <p>True redaction permanently removes the underlying text bytes from the PDF structure and strips hidden XMP/Author metadata. Use an offline tool like <strong>SafePDF</strong> so private statements never leave your computer.</p>
-      <a class="btn" href="https://audiorealm.github.io/SafePDF/">Download Free SafePDF</a>
+      <h2 id="g2">2. SafePDF — Offline Permanent PDF Redactor, Merger, Splitter &amp; Locker (Free)</h2>
+      <p><strong>Purpose:</strong> Permanently delete sensitive text (names, phone numbers, CNICs, IBANs, emails) from PDFs offline—never just drawing visual black boxes—plus merge, split, strip hidden metadata, and password-lock PDFs.</p>
+      <h3>Step-by-Step Guide:</h3>
+      <ol>
+        <li><strong>Tab 1 — Permanent Redact &amp; Scrub:</strong> Click <strong>Browse PDF...</strong> to select your document.</li>
+        <li>Enter exact text patterns, emails, numbers, or sensitive terms to erase completely from the PDF's underlying bytes and strip XMP/Author metadata.</li>
+        <li>Click <strong>Permanently Redact &amp; Save PDF...</strong> and save the cleaned PDF copy (your original file stays untouched).</li>
+        <li><strong>Tab 2 — Merge, Split &amp; Lock:</strong> Use <strong>Add PDF(s)...</strong> + <strong>Merge &amp; Save PDF...</strong> to combine multiple PDFs, <strong>Extract Pages from Input PDF...</strong> to split page ranges, or <strong>Lock Input PDF with Password...</strong> to apply offline AES-256 encryption.</li>
+      </ol>
+      <a class="btn" href="https://github.com/audiorealm/SafePDF/releases/latest/download/SafePDF.zip">Download SafePDF.zip</a>
+      <a class="btn-sec" href="https://audiorealm.github.io/SafePDF/">Product Page</a>
     </article>
 
     <article id="metadata-privacy" class="card" aria-labelledby="g3">
-      <h2 id="g3">3. Hidden GPS &amp; Author Data Inside Your Photos, Word Docs &amp; MP3s</h2>
-      <p>Every smartphone photo can embed exact GPS latitude/longitude coordinates, and Word or PDF files often store your full computer username, company name, and editing software.</p>
-      <p>Before sending client deliverables or posting files online, scan your folder offline with <strong>ZeroTrace</strong> to inspect risk levels and generate clean, metadata-free copies.</p>
-      <a class="btn" href="https://audiorealm.github.io/ZeroTrace/">Download Free ZeroTrace</a>
+      <h2 id="g3">3. ZeroTrace — Bulk Metadata, GPS &amp; Author Scrubber (Free)</h2>
+      <p><strong>Purpose:</strong> Inspect and strip hidden GPS coordinates, phone camera serial numbers, Windows/Word author usernames, and audio tags across Photos, PDFs, DOCX files, and MP3/WAV tracks 100% offline.</p>
+      <h3>Step-by-Step Guide:</h3>
+      <ol>
+        <li>On the <strong>Metadata Scanner &amp; Scrubber</strong> tab, click <strong>Choose File...</strong> for a single document or <strong>Choose Folder...</strong> to scan an entire directory.</li>
+        <li>Click <strong>Scan Metadata</strong> to review every detected privacy field and risk level.</li>
+        <li>Click <strong>Export Privacy Audit Report (.txt)...</strong> if you want a proof log, or click <strong>Strip All Metadata (Save Clean Copies)...</strong> to generate sanitized, tracker-free copies.</li>
+      </ol>
+      <a class="btn" href="https://github.com/audiorealm/ZeroTrace/releases/latest/download/ZeroTrace.zip">Download ZeroTrace.zip</a>
+      <a class="btn-sec" href="https://audiorealm.github.io/ZeroTrace/">Product Page</a>
     </article>
 
     <article id="webp-speed" class="card" aria-labelledby="g4">
-      <h2 id="g4">4. How to Convert Hundreds of PNG &amp; JPG Images to WebP Offline (No 20-File Limit)</h2>
-      <p>Converting heavy PNG screenshots and product photos to WebP can shrink page weight by 60%–85% while keeping sharp quality—without uploading client assets to online compressors with strict file limits.</p>
-      <p>Use <strong>WebSlim</strong> to batch-convert unlimited folders offline, resize wide images, and strip camera EXIF tags automatically.</p>
-      <a class="btn" href="https://audiorealm.github.io/WebSlim/">Download Free WebSlim</a>
+      <h2 id="g4">4. WebSlim — Unlimited Bulk Image &amp; WebP Compressor (Free)</h2>
+      <p><strong>Purpose:</strong> Compress unlimited PNG, JPG, BMP, and TIFF images into fast, web-ready WebP, JPEG, or PNG files offline (shrinks file sizes 60%–85% with automatic EXIF/GPS stripping and no 20-file online cap).</p>
+      <h3>Step-by-Step Guide:</h3>
+      <ol>
+        <li>On the <strong>Bulk Compressor</strong> tab, choose <strong>Browse Folder...</strong> or <strong>Browse File...</strong> and pick a destination using <strong>Choose Output...</strong>.</li>
+        <li>Select output format (<code>WebP</code> recommended for websites), quality percentage, and optional max width/height resizing.</li>
+        <li>Click <strong>Compress All Images Offline</strong> and let WebSlim convert every image locally with clean progress readouts.</li>
+      </ol>
+      <a class="btn" href="https://github.com/audiorealm/WebSlim/releases/latest/download/WebSlim.zip">Download WebSlim.zip</a>
+      <a class="btn-sec" href="https://audiorealm.github.io/WebSlim/">Product Page</a>
+    </article>
+
+    <article id="tradepulse-guide" class="card" aria-labelledby="g5">
+      <h2 id="g5">5. TradePulse Pro — Multi-Exchange Crypto, Gold &amp; Forex Terminal</h2>
+      <p><strong>Purpose:</strong> Scan live Crypto, Gold (<code>PAXGUSDT</code>), and Forex markets, test strategies on 500 historical candles, practice risk-free with a $10,000 Paper Auto-Bot, and execute live or Testnet spot trades with server-side OCO Stop-Loss/Take-Profit protection—100% accessible with NVDA speech alerts.</p>
+      <h3>Step-by-Step Guide (7 Sidebar Screens):</h3>
+      <ol>
+        <li><strong>Live Market Dashboard:</strong> Search coins (<code>BTC</code>, <code>SOL</code>, <code>PAXG</code>), pick candle interval (<code>15m</code> or <code>1h</code> recommended), click <strong>Refresh</strong> (or enable <code>Auto 30s</code>), and press <strong>Speak Signal</strong> to hear Price (USD &amp; PKR), Signal, Confidence %, RSI, Stop-Loss, and Take-Profit aloud.</li>
+        <li><strong>Portfolio &amp; Auto-Trading Bot:</strong> Practice risk-free on your $10,000 virtual balance first. Set <code>Risk %</code> (<code>1.0%–1.5%</code>), <code>Min Conf</code> (<code>72–75</code>), and <code>Max Trades</code> (<code>2–3</code>); built-in <strong>3% Daily Loss Kill-Switch</strong> halts trades automatically for capital protection.</li>
+        <li><strong>Real Exchange Trading:</strong> Start on <strong>Binance Spot Testnet</strong> or connect live <strong>Binance / Bybit / MEXC</strong> API keys (<strong>Spot Trading ONLY — never enable Withdrawals</strong>). Your keys are encrypted locally via Windows DPAPI. Use <strong>Speak Wallet</strong>, <strong>Spot BUY + OCO</strong>, and <strong>Spot SELL Asset</strong> directly from your keyboard.</li>
+        <li><strong>World Brokers &amp; Get API Keys:</strong> Quick official links for 14 major brokers/exchanges plus <strong>Test All Connections</strong> ping check.</li>
+        <li><strong>Historical Strategy Backtester:</strong> Run 200/500-candle historical simulations before risking real funds (aim for Profit Factor &gt; <code>1.20</code>).</li>
+        <li><strong>Forex, Gold &amp; Risk Desk:</strong> Live <code>USD/PKR</code>, <code>EUR</code>, <code>GBP</code>, <code>AED</code>, <code>SAR</code>, Gold/Oz rates, and exact Position Size Calculator.</li>
+        <li><strong>Settings &amp; License Activation:</strong> Toggle voice alerts, copy your <code>Hardware ID</code> (<code>HW-...</code>), and activate your signed <code>TRP3-...</code> Pro License key.</li>
+      </ol>
+      <a class="btn" href="https://github.com/audiorealm/TradePulsePro/releases/latest/download/TradePulsePro.zip">Download TradePulsePro.zip</a>
+      <a class="btn-sec" href="https://audiorealm.github.io/#app5">Read Full Trading A-to-Z Guide</a>
+    </article>
+
+    <article id="clipscribe-guide" class="card" aria-labelledby="g6">
+      <h2 id="g6">6. ClipScribe Studio Pro — Offline AI Captions, Silence Cutter &amp; Audio Mastering Studio</h2>
+      <p><strong>Purpose:</strong> 100% offline Windows alternative to CapCut Pro &amp; Descript with zero watermarks. Automatically remove dead pauses, cut filler words by editing text, generate 99-language Whisper AI captions, create <code>9:16</code> vertical Shorts, master voice to <code>-14 LUFS</code>, and duck background music—<code>FFmpeg 9.1</code> and <code>Whisper AI</code> are already pre-bundled inside the ZIP!</p>
+      <h3>Step-by-Step Guide (6 Tabs):</h3>
+      <ol>
+        <li><strong>1. Auto Silence &amp; Text Cutter:</strong> Open an MP4/MKV/MP3/WAV file, click <strong>1. Scan Dead Silences</strong> to strip awkward pauses automatically (or import AI captions and auto-cut filler words like <em>um, uh</em>). Pick <code>Original</code> or <code>9:16 Blur-Pad Shorts</code>, optionally burn viral captions and pick a broadcast Audio Master preset, then render cleanly.</li>
+        <li><strong>2. AI Captions &amp; Subtitles:</strong> Transcribe offline in English, Urdu, Hindi, Arabic, or 99 languages (with optional <strong>Translate to English</strong>) and export <code>.SRT</code>, <code>.VTT</code>, <code>.ASS</code>, <code>.TXT</code>, or <code>.CSV</code>.</li>
+        <li><strong>3. Audio Master &amp; Music Ducking:</strong> Mix background MP3/WAV music underneath your voice with automatic <code>-12 dB</code> sidechain ducking and broadcast loudness leveling.</li>
+        <li><strong>4. Batch Bulk Processor:</strong> Point at a whole folder of videos or audio files to process every file unattended.</li>
+        <li><strong>5. Voiceover TTS &amp; Extract:</strong> Generate offline <code>-14 LUFS</code> voiceovers from scripts or extract 320k MP3 audio from any video.</li>
+        <li><strong>6. Engines, Models &amp; Pro License:</strong> Verify bundled engines, copy your <code>Hardware ID</code> (<code>HW-...</code>), and activate your signed <code>CSP1-...</code> Monthly or Yearly Pro key.</li>
+      </ol>
+      <a class="btn" href="https://github.com/audiorealm/ClipScribeStudio/releases/latest/download/ClipScribePro.zip">Download ClipScribePro.zip</a>
+      <a class="btn-sec" href="https://audiorealm.github.io/#app6">View ClipScribe Details</a>
     </article>
   </main>
 
   <footer class="container">
-    <p>&copy; 2026 <a href="https://audiorealm.github.io/">AudioRealm</a> by Salman Ali (WhatsApp: 03339922355)</p>
+    <p>&copy; 2026 <a href="https://audiorealm.github.io/">AudioRealm</a> by Salman Ali (WhatsApp: <code>+92 333 9922355</code> / <code>03339922355</code>)</p>
   </footer>
 </body>
 </html>
